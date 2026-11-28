@@ -77,3 +77,5 @@ Usage details are stored in `cost_log.csv`.
 - Calculating estimated API costs.
 - Handling API errors using retries.
 - Logging API usage using CSV files.
+## Project Status
+Project successfully implemented and uploaded to GitHub.
